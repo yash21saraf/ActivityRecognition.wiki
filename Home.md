@@ -81,7 +81,7 @@ The dataset contains 11 actions performed by 12 subjects and all the sensor data
 The NTU RGB-D dataset is a set of 60 actions performed by 40 subjects, and the data being collected from 5 angles i.e.(-90,-45,0,45,90). Along with the video data 25 keypoint 3D Skeletons, IR Depth maps are also available. For starters, we started working with the RGB videos for 4 actions i.e. throw, kick, jump, and salute. The actions are well separated in terms of limb movements. So testing the model for such a dataset would help understanding if there are any other bugs. The dataset has been trained using the above 2 cell LSTM network. 
 To avoid subject bias the data was separated into 3 sets i.e. training, testing, and validation. There were no subjects overlap between the three. All the three sets contained pose extracted from separate users. 
 
-***Following is the representation for the Confusion Matrix-***Following is the representation for the Confusion Matrix- 
+***Following is the representation for the Confusion Matrix-***
  
 ![image](https://github.com/yash21saraf/ActivityRecognition/blob/master/images/NTUConfusion.png)
 
